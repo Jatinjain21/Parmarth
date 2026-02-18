@@ -1,0 +1,250 @@
+body {
+  color: #0b1020;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-size: 18px;
+  font-family: 'Josefin Sans', Arial, sans-serif;
+}
+/* Profile Section Styles */
+.profile-section {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.profile-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+}
+
+.profile-card h2 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #667eea;
+  margin-bottom: 30px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1);
+  border-color: #764ba2;
+}
+
+.profile-details {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.detail-item {
+  background: #f8f9fa;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  transition: background 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.detail-item:hover {
+  background: #e9ecef;
+}
+
+.detail-item strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.edit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Swiggy Job Page Styles */
+.company_main_content {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.company_name_info {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company_name_info img {
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.company_job_container h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.company_post_name {
+  margin: 10px 0;
+  color: #007bff;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.company_job_tags_container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.company_job_tags {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.company_job_tags.one { background: #28a745; }
+.company_job_tags.two { background: #007bff; }
+.company_job_tags.three { background: #6c757d; }
+.company_job_tags.four { background: #dc3545; }
+.company_job_tags.five { background: #ffc107; color: black; }
+
+.company_salary {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+.company_expected_salary {
+  font-weight: bold;
+  color: #555;
+}
+
+.company_salary_amount {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.company_apply_btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.company_apply_btn:hover {
+  background: #0056b3;
+}
+
+.company_about_info {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company_about_info_one_heading {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+}
+
+.company_about_info_one_des {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.company_author_info {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company_author_info_title {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.company_author_about_div1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.company_author_about_div1 img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.company_author_name {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.company_author_pos {
+  margin: 5px 0;
+  color: #666;
+  font-size: 1rem;
+}

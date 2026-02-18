@@ -1,0 +1,354 @@
+.accessibility-panel {
+  position: fixed;
+  right: 0;
+  top: 20%;
+  z-index: 9999;
+  display: flex;
+  align-items: flex-start;
+  font-family: 'Roboto', sans-serif;
+}
+
+.accessibility-toggle {
+  background: #4540DB;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px 0 0 10px;
+  cursor: pointer;
+  font-size: 24px;
+  box-shadow: -2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.accessibility-content {
+  background: white;
+  padding: 20px;
+  border-radius: 0 0 0 10px;
+  box-shadow: -2px 2px 10px rgba(0,0,0,0.1);
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.accessibility-content h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+  border-bottom: 2px solid #4540DB;
+  padding-bottom: 5px;
+  font-size: 18px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-group button {
+  flex: 1;
+  padding: 8px;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.toggle-btn {
+  width: 100%;
+  padding: 10px;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toggle-btn.active {
+  background: #4540DB;
+  color: white;
+  border-color: #4540DB;
+}
+
+.reset-btn {
+  background: transparent;
+  border: 1px solid #d9534f;
+  color: #d9534f;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.reset-btn:hover {
+  background: #d9534f;
+  color: white;
+}
+
+/* High Contrast Overrides */
+body.high-contrast, body.high-contrast * {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+  box-shadow: none !important;
+}
+
+body.high-contrast img {
+  filter: grayscale(100%) contrast(120%);
+}
+
+body.high-contrast .accessibility-content {
+  border: 2px solid white;
+}
+
+body.high-contrast .toggle-btn.active {
+  background: #fff !important;
+  color: #000 !important;
+  font-weight: bold;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .accessibility-content {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .accessibility-content h3 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .toggle-btn,
+body.dark-mode .btn-group button {
+  background-color: #333;
+  color: #e0e0e0;
+  border-color: #555;
+}
+
+body.dark-mode .toggle-btn.active {
+  background-color: #4540DB;
+  color: white;
+  border-color: #4540DB;
+}
+
+body.dark-mode nav,
+body.dark-mode .card,
+body.dark-mode .job-card,
+body.dark-mode .box {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Dyslexia Friendly Font */
+body.dyslexia-font, body.dyslexia-font * {
+  font-family: 'Comic Sans MS', 'Verdana', sans-serif !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.05em !important;
+}
+
+.accessibility-select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #f0f0f0;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+/* Color Blindness Filters */
+body.cb-protanopia { filter: url('#protanopia'); }
+body.cb-deuteranopia { filter: url('#deuteranopia'); }
+body.cb-tritanopia { filter: url('#tritanopia'); }
+body.cb-achromatopsia { filter: url('#achromatopsia'); }
+
+/* Help & Guide Overlay */
+.help-guide-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.help-guide-container {
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  height: 85vh;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.help-guide-header {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.help-guide-header h2 {
+  margin: 0;
+  color: #4540DB;
+}
+
+.close-help-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #666;
+}
+
+.help-guide-content {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.help-section {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 20px;
+}
+
+.step-list {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.help-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tts-btn, .sign-btn {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sign-video-modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.sign-video-content {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.sign-video-content video {
+  max-width: 100%;
+  max-height: 60vh;
+}
+
+.close-modal {
+  float: right;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Report Form Styles */
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.submit-btn {
+  background-color: #4540DB;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.submit-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Notification Styles */
+.notification-item {
+  background: #f9f9f9;
+  border-left: 4px solid #4540DB;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.no-notifications {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+}
